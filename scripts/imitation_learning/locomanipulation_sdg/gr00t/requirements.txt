@@ -5,7 +5,7 @@ numpy==1.26.4
 pyarrow==14.0.1
 pydantic==2.10.6
 numpydantic==1.6.7
-transformers==4.51.3
+transformers==5.25.0
 huggingface-hub==0.36.2
 diffusers==0.35.1
 # RigidTransform in the SDG converter needs SciPy >=1.16.
